@@ -3,7 +3,7 @@
   "owner": {
     "name": "yunusyavuz16"
   },
-  "description": "evaluate-anything: strict, evidence-graded design-thinking evaluation of any idea, with a plan for what real people must validate.",
+  "description": "evaluate-anything: strict, evidence-based startup and product idea validation for Claude Code, with a plan for what real people must verify.",
   "plugins": [
     {
       "name": "evaluate-anything",

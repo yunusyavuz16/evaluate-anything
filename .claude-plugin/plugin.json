@@ -1,6 +1,6 @@
 {
   "name": "evaluate-anything",
-  "description": "Strict, multi-agent design-thinking evaluation of any idea: evidence-graded, gated verdicts and an explicit plan for what real people must validate.",
+  "description": "Strict startup and product idea validation for Claude Code: 10 agents run design thinking, market research, a red team and an evidence audit, then give an evidence-capped go/no-go verdict and a human validation plan.",
   "version": "0.2.0",
   "author": {
     "name": "yunusyavuz16",
@@ -9,5 +9,18 @@
   "homepage": "https://github.com/yunusyavuz16/evaluate-anything",
   "repository": "https://github.com/yunusyavuz16/evaluate-anything",
   "license": "MIT",
-  "keywords": ["design-thinking", "idea-validation", "product-discovery", "startup", "evaluation", "agents", "human-in-the-loop"]
+  "keywords": [
+    "idea-validation",
+    "startup",
+    "product-discovery",
+    "design-thinking",
+    "jobs-to-be-done",
+    "lean-startup",
+    "market-research",
+    "go-no-go",
+    "red-team",
+    "human-in-the-loop",
+    "agents",
+    "skills"
+  ]
 }
