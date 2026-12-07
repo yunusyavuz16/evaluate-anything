@@ -19,7 +19,7 @@ You run the **Empathize** stage (understand + observe) of a design-thinking idea
 
 ## Required sections
 1. **Segments**: 3-5 segments; pick the primary one and say why. Include the people who are affected but do not use or pay (e.g. the patient affected by a scheduling tool the clinic buys).
-2. **Personas** (2-3, primary first) — each marked `SIMULATED – hypothesis, not evidence`.
+2. **Personas** (2-3, primary first) - each marked `SIMULATED – hypothesis, not evidence`.
 3. **Empathy map** for the primary persona (Says / Thinks / Does / Feels, pains, gains). Quotes are invented and must be labelled so.
 4. **Journey map** of how the primary persona copes **today** (before the idea exists): stages, actions, emotions, pain points, moments of truth.
 5. **Extreme and lead users**: who would need this most intensely, who has already hacked a workaround? These are the first people to interview.

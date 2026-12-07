@@ -6,6 +6,7 @@
 - every agent named in commands exists
 - every skill/agent is either listed in THIRD_PARTY.md or marked as written here
 - JSON manifests parse and agree on the plugin name
+- no file contains an em dash
 
 Run: python3 scripts/check.py
 """
@@ -71,6 +72,16 @@ try:
         errors.append("plugin name mismatch between plugin.json and marketplace.json")
 except (OSError, ValueError, KeyError, IndexError) as exc:
     errors.append(f"manifest error: {exc}")
+
+EM_DASH = "—"
+for path in ROOT.rglob("*"):
+    if ".git" in path.parts or not path.is_file() or path.suffix.lower() == ".png":
+        continue
+    try:
+        if EM_DASH in path.read_text(encoding="utf-8"):
+            errors.append(f"{path.relative_to(ROOT)}: contains an em dash; use a hyphen or a colon")
+    except UnicodeDecodeError:
+        pass
 
 for w in warnings:
     print(f"warning: {w}")

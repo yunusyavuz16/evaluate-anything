@@ -25,7 +25,7 @@ An evaluation is only as strong as its weakest load-bearing claim. This skill ma
 1. List every **load-bearing claim**: a claim that, if false, would change the verdict (problem exists, users want it, they will pay, it can be built, it is legal, the market is big enough, competitors cannot copy it...).
 2. Give each claim one level, the source (URL, interview ID, document), and the **dimension** it supports (problem, value, market, feasibility, viability, risk, team).
 3. Check every number: percentages, market sizes, prices, growth rates. No source → mark `E0 – UNSOURCED NUMBER` and say it must not be used in a pitch.
-4. Check citations: does the source say this exact thing, for this market, this population, this year? A general study ("people who plan meals waste 30% less food") does not support a specific product claim ("our app will cut food waste 30%") — grade the product claim **E0** and note the inference gap.
+4. Check citations: does the source say this exact thing, for this market, this population, this year? A general study ("people who plan meals waste 30% less food") does not support a specific product claim ("our app will cut food waste 30%") - grade the product claim **E0** and note the inference gap.
 5. Flag **circular evidence**: an agent's output cited as support for another agent's output is still E0.
 6. Flag **survivorship and authority bias**: "X company did it so it works" is E0 for this idea.
 

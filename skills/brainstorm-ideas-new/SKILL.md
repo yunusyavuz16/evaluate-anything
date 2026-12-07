@@ -15,7 +15,7 @@ If the user provides files (market research, competitive analysis), read them fi
 
 ### Domain Context
 
-**Initial Discovery vs Continuous Discovery**: Initial Discovery focuses on vision, business model, and market validation — you're testing whether the product should exist. Continuous Discovery runs in parallel with delivery — you're constantly learning and iterating on a live product. This skill is for **initial discovery**.
+**Initial Discovery vs Continuous Discovery**: Initial Discovery focuses on vision, business model, and market validation - you're testing whether the product should exist. Continuous Discovery runs in parallel with delivery - you're constantly learning and iterating on a live product. This skill is for **initial discovery**.
 
 ### Instructions
 
@@ -23,15 +23,15 @@ The user will describe their target segment, opportunity, and desired outcomes. 
 
 1. **Understand the opportunity**: Confirm the product concept, target market segment, and what the users want to achieve.
 
-2. **Ideate from three perspectives** — generate 5 specific feature ideas each from:
-   - **Product Manager**: Focus on market fit, value creation, and competitive advantage
-   - **Product Designer**: Focus on user experience, onboarding, and engagement
-   - **Software Engineer**: Focus on technical innovation, API integrations, and platform capabilities
+2. **Ideate from three perspectives** - generate 5 specific feature ideas each from:
+  - **Product Manager**: Focus on market fit, value creation, and competitive advantage
+  - **Product Designer**: Focus on user experience, onboarding, and engagement
+  - **Software Engineer**: Focus on technical innovation, API integrations, and platform capabilities
 
 3. **Prioritize the top 5 ideas** across all perspectives. For a new product, weight heavily toward:
-   - Core value delivery (does it solve the primary problem?)
-   - Speed to validate (can we test this quickly?)
-   - Differentiation potential
+  - Core value delivery (does it solve the primary problem?)
+  - Speed to validate (can we test this quickly?)
+  - Differentiation potential
 
 4. **For each prioritized idea**, provide reasoning and key assumptions to test.
 

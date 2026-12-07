@@ -18,45 +18,45 @@ A pre-mortem is a structured risk-identification exercise that forces teams to t
 1. **Gather the PRD**: If the user provides a PRD or product plan file, read it thoroughly. Understand the product, target market, key assumptions, and timeline. If relevant, use web search to research competitive landscape or market conditions.
 
 2. **Think Step by Step**:
-   - Imagine the product launches in 14 days
-   - Now imagine it fails—customers don't adopt it, revenue targets miss, reputation takes a hit
-   - What went wrong?
-   - What did we miss or not execute well?
-   - What were we overconfident about?
+  - Imagine the product launches in 14 days
+  - Now imagine it fails - customers don't adopt it, revenue targets miss, reputation takes a hit
+  - What went wrong?
+  - What did we miss or not execute well?
+  - What were we overconfident about?
 
 3. **Categorize Risks**: Classify each potential failure as one of three types:
 
    **Tigers**: Real problems you personally see that could derail the project
-   - Based on evidence, past experience, or clear logic
-   - Should keep you awake at night
-   - Require action
+  - Based on evidence, past experience, or clear logic
+  - Should keep you awake at night
+  - Require action
 
    **Paper Tigers**: Problems others might worry about, but you don't believe in them
-   - Valid concerns on the surface, but unlikely or overblown
-   - Not worth significant resource investment
-   - Worth documenting to align stakeholders
+  - Valid concerns on the surface, but unlikely or overblown
+  - Not worth significant resource investment
+  - Worth documenting to align stakeholders
 
    **Elephants**: Something you're not sure is a problem, but the team isn't discussing it enough
-   - Unspoken concerns or assumptions nobody is validating
-   - Could be real; you're unsure
-   - Deserve investigation before launch
+  - Unspoken concerns or assumptions nobody is validating
+  - Could be real; you're unsure
+  - Deserve investigation before launch
 
 4. **Classify Tigers by Urgency**:
 
    **Launch-Blocking**: Must be solved before launch
-   - Example: Core feature broken, regulatory blocker, key customer dependency unmet
+  - Example: Core feature broken, regulatory blocker, key customer dependency unmet
 
    **Fast-Follow**: Must be solved within 30 days post-launch
-   - Example: Performance issues, secondary features incomplete
+  - Example: Performance issues, secondary features incomplete
 
    **Track**: Monitor post-launch; solve if it becomes an issue
-   - Example: Nice-to-have features, edge cases
+  - Example: Nice-to-have features, edge cases
 
 5. **Create Action Plans**: For every Launch-Blocking Tiger:
-   - Describe the risk clearly
-   - Suggest a concrete mitigation action
-   - Identify the best owner (function/person)
-   - Set a decision/completion date
+  - Describe the risk clearly
+  - Suggest a concrete mitigation action
+  - Identify the best owner (function/person)
+  - Set a decision/completion date
 
 6. **Structure Output**: Present the analysis as:
 
@@ -80,7 +80,7 @@ A pre-mortem is a structured risk-identification exercise that forces teams to t
 
 ## Notes
 
-- Be honest and constructive—the goal is to improve launch readiness, not assign blame
+- Be honest and constructive - the goal is to improve launch readiness, not assign blame
 - Default to "Tiger" if unsure; it's better to address risks early
 - Involve cross-functional perspectives (engineering, design, go-to-market) in your analysis
 - Elephants come out only when people can raise them without their name attached. With the team, collect risks anonymously before discussing them: a live Q&A room where people write risks and upvote each other's ranks the most widely shared worry first (the live-qa skill)

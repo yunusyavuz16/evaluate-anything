@@ -24,20 +24,20 @@ The user will describe their product and available research data. Work through t
 
 1. **Gather inputs**: Confirm the product, target audience, and available research data. Ask for clarification if anything is ambiguous.
 2. **Identify behavioral patterns**: Analyze the research data to find clusters of behaviors, motivations, and needs.
-3. **Define 2-4 personas** — for each persona, include:
-   - Name, photo description, and a one-line quote that captures their mindset
-   - Demographics: age range, occupation, tech comfort, relevant context
-   - Goals: what they want to achieve (functional, emotional, social)
-   - Frustrations: current pain points and unmet needs
-   - Behaviors: how they currently approach the problem
-   - Scenario: a brief day-in-the-life narrative
-   - Design implications: what this means for product decisions
+3. **Define 2-4 personas** - for each persona, include:
+  - Name, photo description, and a one-line quote that captures their mindset
+  - Demographics: age range, occupation, tech comfort, relevant context
+  - Goals: what they want to achieve (functional, emotional, social)
+  - Frustrations: current pain points and unmet needs
+  - Behaviors: how they currently approach the problem
+  - Scenario: a brief day-in-the-life narrative
+  - Design implications: what this means for product decisions
 4. **Prioritize**: Identify the primary persona (the one the design must satisfy first) and explain why.
 5. **Highlight gaps**: Note any research gaps that would strengthen the personas.
 6. Think step by step. Present personas in a clear, structured format. If the output is substantial, save it as a markdown document in the user's workspace.
 
 ## Further Reading
 
-- About Face — Alan Cooper
-- Lean UX — Jeff Gothelf and Josh Seiden
-- Just Enough Research — Erika Hall
+- About Face - Alan Cooper
+- Lean UX - Jeff Gothelf and Josh Seiden
+- Just Enough Research - Erika Hall

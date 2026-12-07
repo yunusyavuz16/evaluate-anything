@@ -9,21 +9,21 @@ NABC (SRI International) is the short business case used at project initiation t
 
 ## Sections
 
-**N — Need**
+**N - Need**
 - Who has the need (segment), how many (sized, with source), how often, how painful.
 - Evidence for the need: interviews, observed behavior, data. State the level (E0-E5).
 - Market demand / strategic opportunity / social need / environmental consideration that drives it.
 
-**A — Approach**
+**A - Approach**
 - What will be done: the minimum version first, not the full vision.
 - What makes it work (key resources, data, partners), and what it explicitly does NOT do.
 
-**B — Benefits per cost**
+**B - Benefits per cost**
 - Benefits to the user and to the payer (they may differ), quantified only with sources.
 - Costs: to build, to run, to switch for the user (time, learning, risk), and to sell.
 - Benefit-per-cost compared with the best alternative, including "do nothing".
 
-**C — Competition**
+**C - Competition**
 - Direct competitors, substitutes, the status quo, and in-house solutions.
 - Why this approach is better for a specific segment; why incumbents haven't done it (the honest answer).
 

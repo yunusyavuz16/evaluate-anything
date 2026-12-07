@@ -10,13 +10,13 @@ A good problem statement focuses the work, inspires the team, and gives a refere
 ## Steps
 
 1. **If the idea arrives as a solution** ("an app that..."), first ask: what problem would make this necessary? Write that problem; evaluate the problem, not the app.
-2. **Write the 5W1H paragraph** — one paragraph, labelled inline:
-   - **Who** experiences it (specific segment, not "everyone")
-   - **What** they are trying to achieve / what goes wrong
-   - **Where** it happens (setting, context, channel)
-   - **When** it happens or matters (trigger, frequency, moment)
-   - **Why** it matters (consequence, cost, emotion)
-   - **How** they cope today (current workaround or alternative)
+2. **Write the 5W1H paragraph** - one paragraph, labelled inline:
+  - **Who** experiences it (specific segment, not "everyone")
+  - **What** they are trying to achieve / what goes wrong
+  - **Where** it happens (setting, context, channel)
+  - **When** it happens or matters (trigger, frequency, moment)
+  - **Why** it matters (consequence, cost, emotion)
+  - **How** they cope today (current workaround or alternative)
 3. **Extract the WHAT**: one sentence, the core outcome the user needs.
 4. **Solution check**: remove any technology or feature words (AI, app, platform, IoT, automation...). If the sentence still makes sense, it is a problem; if it collapses, it was a solution.
 5. **Point of View (POV)**: `[User] needs [need, as a verb] because [surprising insight].` The insight must be something not obvious from the idea itself; if none is known yet, write `INSIGHT UNKNOWN – needs empathy research`.

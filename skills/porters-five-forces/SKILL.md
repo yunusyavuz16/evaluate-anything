@@ -1,6 +1,6 @@
 ---
 name: porters-five-forces
-description: "Perform Porter's Five Forces analysis — competitive rivalry, supplier power, buyer power, threat of substitutes, and threat of new entrants. Use when analyzing industry dynamics, assessing competitive forces, or evaluating market attractiveness."
+description: "Perform Porter's Five Forces analysis - competitive rivalry, supplier power, buyer power, threat of substitutes, and threat of new entrants. Use when analyzing industry dynamics, assessing competitive forces, or evaluating market attractiveness."
 ---
 # Porter's Five Forces
 
@@ -183,13 +183,13 @@ The risk that new competitors will enter the market and capture share.
 1. Assess each of the five forces (High, Medium, Low)
 2. Rate industry attractiveness (High rivalry + strong forces = less attractive)
 3. For each force, identify:
-   - Current state and trend (getting stronger/weaker)
-   - Key players or dynamics
-   - Implications for profitability
+  - Current state and trend (getting stronger/weaker)
+  - Key players or dynamics
+  - Implications for profitability
 4. Prioritize the 2-3 forces most critical to your strategy
 5. Develop strategic responses:
-   - How can we reduce threat of high-power forces?
-   - How can we leverage weak forces for advantage?
+  - How can we reduce threat of high-power forces?
+  - How can we leverage weak forces for advantage?
 6. Identify competitive positioning opportunities
 7. Create strategic initiatives aligned with force analysis
 

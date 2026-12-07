@@ -23,7 +23,7 @@ All files `00`-`09`. Weight `08-red-team.md` and `09-evidence-audit.md` heavily:
 3. **Score table**: dimension, raw score, evidence level, cap, capped score, reason; weighted total.
 4. **Red-team response**: each Critical/Major finding → answered (how) / unanswered (impact on score).
 5. **NABC** with evidence tags and the collapse assumption.
-6. **Steel-man**: the strongest honest case for the idea (one paragraph) — so the verdict is not a straw man.
+6. **Steel-man**: the strongest honest case for the idea (one paragraph) - so the verdict is not a straw man.
 7. **Conditions / next tests** that would move the verdict up, and **what would move it down**.
 8. **Human review checklist**: every REQUIRED human check (from all stages), the blind re-score sheet (agent scores filled, human columns empty), and the sign-off line: "This evaluation is not a decision until the checks above are done by people."
 9. **Recommendations**: 3-7 concrete, ordered actions (what, who, by when, cost), starting with the cheapest action that produces E3+ evidence.

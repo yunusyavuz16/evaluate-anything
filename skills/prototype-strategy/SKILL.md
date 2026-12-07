@@ -31,4 +31,4 @@ Pixel-perfect mockups, coded prototypes, motion prototypes. Best for: visual des
 - Prototype the riskiest assumption first
 - Don't over-invest before testing
 - Make it clear it is a prototype (avoid polished for early feedback)
-- Plan for iteration — build to throw away
+- Plan for iteration - build to throw away

@@ -16,12 +16,12 @@ If the user provides files (competitor pricing, survey data, financial models, o
 ### Instructions
 
 1. **Understand the value delivered**:
-   - What is the core value proposition?
-   - What is the customer's alternative (and its cost)?
-   - What quantifiable outcomes does the product deliver? (time saved, revenue gained, cost reduced)
-   - What is the customer's willingness to pay based on that value?
+  - What is the core value proposition?
+  - What is the customer's alternative (and its cost)?
+  - What quantifiable outcomes does the product deliver? (time saved, revenue gained, cost reduced)
+  - What is the customer's willingness to pay based on that value?
 
-2. **Evaluate pricing models** — recommend the best fit:
+2. **Evaluate pricing models** - recommend the best fit:
 
    | Model | Best For | Example |
    |---|---|---|
@@ -34,31 +34,31 @@ If the user provides files (competitor pricing, survey data, financial models, o
    | **Value-based** | High-impact enterprise tools | Salesforce, Palantir |
 
 3. **Analyze competitive pricing**:
-   - Map competitor pricing tiers and what's included
-   - Identify where your product sits (premium, mid-market, budget)
-   - Find pricing gaps or opportunities
-   - Note any industry pricing conventions
+  - Map competitor pricing tiers and what's included
+  - Identify where your product sits (premium, mid-market, budget)
+  - Find pricing gaps or opportunities
+  - Note any industry pricing conventions
 
 4. **Design the pricing structure**:
-   - **Tiers**: Define 2-4 tiers with clear differentiation
-   - **Feature gating**: Which features go in which tier? (Use value metrics, not arbitrary limits)
-   - **Value metric**: What unit do you charge on? (users, events, storage, API calls)
-   - **Anchor pricing**: Set the most popular tier to feel like the obvious choice
-   - **Annual discount**: Typically 15-20% off monthly pricing
+  - **Tiers**: Define 2-4 tiers with clear differentiation
+  - **Feature gating**: Which features go in which tier? (Use value metrics, not arbitrary limits)
+  - **Value metric**: What unit do you charge on? (users, events, storage, API calls)
+  - **Anchor pricing**: Set the most popular tier to feel like the obvious choice
+  - **Annual discount**: Typically 15-20% off monthly pricing
 
 5. **Estimate price sensitivity**:
-   - Van Westendorp Price Sensitivity Meter (if survey data available):
-     - Too cheap → quality concerns
-     - Cheap → good value
-     - Expensive → starting to hesitate
-     - Too expensive → won't buy
-   - Alternatively, estimate based on competitor pricing and value delivered
+  - Van Westendorp Price Sensitivity Meter (if survey data available):
+    - Too cheap → quality concerns
+    - Cheap → good value
+    - Expensive → starting to hesitate
+    - Too expensive → won't buy
+  - Alternatively, estimate based on competitor pricing and value delivered
 
 6. **Plan pricing experiments**:
-   - A/B test pricing pages (different price points, tier names, feature bundles)
-   - Founder-led sales conversations to test willingness to pay
-   - Landing page tests with different price anchors
-   - Cohort analysis of conversion rates by price point
+  - A/B test pricing pages (different price points, tier names, feature bundles)
+  - Founder-led sales conversations to test willingness to pay
+  - Landing page tests with different price anchors
+  - Cohort analysis of conversion rates by price point
 
 7. **Output a pricing recommendation**:
    ```
@@ -69,10 +69,10 @@ If the user provides files (competitor pricing, survey data, financial models, o
    |---|---|---|---|---|
 
    Key Assumptions:
-   - [Assumption] → [How to test]
+  - [Assumption] → [How to test]
 
    Risks:
-   - [Risk] → [Mitigation]
+  - [Risk] → [Mitigation]
    ```
 
 Think step by step. Save as markdown. Flag any assumptions that need validation before launch.

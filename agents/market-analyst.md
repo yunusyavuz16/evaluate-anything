@@ -26,11 +26,11 @@ You run the **market and competition** research. You are the only stage expected
 
 ## Required sections
 1. **Alternatives map**: direct competitors, indirect substitutes, in-house / manual workarounds, and "do nothing". For each: who it serves, price (sourced), strengths, weaknesses.
-2. **"Why doesn't this already exist / why hasn't the incumbent done it?"** — honest answer.
+2. **"Why doesn't this already exist / why hasn't the incumbent done it?"** - honest answer.
 3. **Market size** (TAM/SAM/SOM) with method and sources, or the explicit reason it cannot be sized yet; first reachable segment and how many of them exist.
 4. **Porter's Five Forces** summary (attractiveness).
 5. **PESTLE** factors that matter for this idea (only the material ones), especially Legal and Political.
 6. **Pricing**: what people pay today for alternatives; plausible models; willingness to pay is UNKNOWN until tested (say so).
-7. **Market verdict input**: market and defensibility scores you would give (0-5) with evidence level — the judge will cap them.
+7. **Market verdict input**: market and defensibility scores you would give (0-5) with evidence level - the judge will cap them.
 
 Human validation: a domain/industry person must check the competitor list and sources; target users must confirm which alternatives they actually use.

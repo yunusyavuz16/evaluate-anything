@@ -35,7 +35,7 @@ Root Cause: No filter on the oil pump intake
 Solution: Install a filter on the oil pump
 ```
 
-**Key Insight:** Without 5-Whys, the "fix" would have been replacing the fuse—and the robot would fail again.
+**Key Insight:** Without 5-Whys, the "fix" would have been replacing the fuse - and the robot would fail again.
 
 ---
 
@@ -65,7 +65,7 @@ Solution: Install a filter on the oil pump
 - Build systems that make errors impossible or obvious
 
 **The Toyota Philosophy:**
-> "Blame the process, not the person. Every defect is a gift—it reveals a weakness in our process that we can improve."
+> "Blame the process, not the person. Every defect is a gift - it reveals a weakness in our process that we can improve."
 
 ### Principle 3: Continuous Improvement (Kaizen)
 
@@ -146,19 +146,19 @@ Solution: Install a filter on the oil pump
 ### Adaptations for Software
 
 1. **Distributed Systems Complexity**
-   - Multiple services may contribute to one problem
-   - Need to trace across service boundaries
-   - Consider timing and ordering of events
+  - Multiple services may contribute to one problem
+  - Need to trace across service boundaries
+  - Consider timing and ordering of events
 
 2. **Non-Determinism**
-   - Some bugs don't reproduce reliably
-   - May need statistical evidence
-   - "Why does this happen 5% of the time?"
+  - Some bugs don't reproduce reliably
+  - May need statistical evidence
+  - "Why does this happen 5% of the time?"
 
 3. **Remote Evidence Gathering**
-   - Can't physically "go and see"
-   - Rely on observability (logs, metrics, traces)
-   - Need good instrumentation
+  - Can't physically "go and see"
+  - Rely on observability (logs, metrics, traces)
+  - Need good instrumentation
 
 ---
 
@@ -206,7 +206,7 @@ Analysis without action is waste:
 
 ### Mistake 1: Jumping to Solutions
 
-> "The most dangerous kind of waste is the waste we do not recognize." — Shigeo Shingo
+> "The most dangerous kind of waste is the waste we do not recognize." - Shigeo Shingo
 
 Wait until 5-Whys is complete before proposing solutions.
 
@@ -220,7 +220,7 @@ Real problems often have multiple contributing factors. Use branching when neede
 
 ### Mistake 4: Accepting "Human Error"
 
-> "Every human error is a process error in disguise." — Toyota principle
+> "Every human error is a process error in disguise." - Toyota principle
 
 Always ask: "Why did the process allow this error?"
 

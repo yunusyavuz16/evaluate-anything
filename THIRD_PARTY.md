@@ -1,7 +1,8 @@
 # Third-party components
 
 Reused instead of rewritten (project rule: search GitHub first, write only what has no good upstream).
-All files below are copied **unmodified**; upstream license texts are in `licenses/`.
+All files below are copied unmodified except for one typographic change: em dashes were replaced with hyphens
+(house style of this repository). Upstream license texts are in `licenses/`.
 Every file was read or scanned before inclusion: no shell commands, tool permissions or hidden instructions
 beyond the stated framework. (wondelai skills contain Amazon affiliate links in "Further Reading"; left as is.)
 

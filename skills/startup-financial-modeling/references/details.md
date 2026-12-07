@@ -1,4 +1,4 @@
-# startup-financial-modeling — detailed sections
+# startup-financial-modeling - detailed sections
 
 ## Step-by-Step Process
 

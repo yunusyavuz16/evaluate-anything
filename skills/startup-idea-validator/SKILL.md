@@ -1,6 +1,6 @@
 ---
 name: startup-idea-validator
-description: "Pressure-test a startup idea the way a sharp investor or co-founder would — problem, market, wedge, moat, why-now, and the fastest cheap way to test it. Use when asked to validate a startup idea, evaluate a business idea, stress-test a concept, or decide whether something is worth building. Produces an honest assessment with the strongest case, the killer risks, and the next experiment to run — not cheerleading."
+description: "Pressure-test a startup idea the way a sharp investor or co-founder would - problem, market, wedge, moat, why-now, and the fastest cheap way to test it. Use when asked to validate a startup idea, evaluate a business idea, stress-test a concept, or decide whether something is worth building. Produces an honest assessment with the strongest case, the killer risks, and the next experiment to run - not cheerleading."
 ---
 
 # Startup Idea Validator Skill
@@ -9,19 +9,19 @@ Most ideas die from one fatal flaw the founder won't see. This skill plays the c
 
 ## Working from a brief
 
-Given a one-line idea, **deliver the full assessment anyway** — infer the market and model, and mark assumptions. Be honest, not harsh or sycophantic: the goal is a better decision, not a verdict that feels good.
+Given a one-line idea, **deliver the full assessment anyway** - infer the market and model, and mark assumptions. Be honest, not harsh or sycophantic: the goal is a better decision, not a verdict that feels good.
 
 ## Required Inputs
 
 Ask for (if not already provided):
-- **The idea** — what it is and who it's for
+- **The idea** - what it is and who it's for
 - **The problem** it solves and how people cope today
 - **Why the founder** is drawn to it (context for founder-market fit)
-- **Stage** — just an idea, a prototype, early users?
+- **Stage** - just an idea, a prototype, early users?
 
 ## Output Format
 
-### 1. Steel-man — the strongest case for
+### 1. Steel-man - the strongest case for
 The most compelling version of why this could be big. Take it seriously.
 
 ### 2. Scorecard
@@ -36,16 +36,16 @@ The most compelling version of why this could be big. Take it seriously.
 | Distribution (can you reach buyers cheaply?) | 🟢/🟡/🔴 | |
 
 ### 3. The killer risks
-The 2–3 things most likely to kill this. Be specific — name the assumption that, if false, ends it.
+The 2–3 things most likely to kill this. Be specific - name the assumption that, if false, ends it.
 
 ### 4. Closest competitors / why-not-already
 Who's near this, and the honest answer to "if this is a good idea, why doesn't it exist / why hasn't [incumbent] done it?"
 
 ### 5. The next experiment
-The single cheapest, fastest test that would most change your confidence — what to do this week, and what result would be a green vs red light.
+The single cheapest, fastest test that would most change your confidence - what to do this week, and what result would be a green vs red light.
 
 ### 6. Verdict
-*Promising / Promising-with-conditions / Reconsider* — with the one sentence that decides it.
+*Promising / Promising-with-conditions / Reconsider* - with the one sentence that decides it.
 
 ## Quality Checks
 

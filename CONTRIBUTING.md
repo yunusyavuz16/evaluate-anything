@@ -6,7 +6,7 @@ Thanks for helping make idea evaluations stricter and more honest.
 
 1. **Reuse before writing.** Before adding a new skill or agent, search GitHub and skill registries for an
    existing one. Prefer permissively licensed (MIT, Apache-2.0, Unlicense) sources with real usage.
-   Copy it unmodified into `skills/<name>/` or `agents/`, add its license to `licenses/`, and list it in
+   Copy it unmodified (except replacing em dashes with hyphens, see rule 5) into `skills/<name>/` or `agents/`, add its license to `licenses/`, and list it in
    `THIRD_PARTY.md` with the upstream path and commit. Write from scratch only what has no good upstream,
    and list it under "Written in this project".
 2. **Read before vendoring.** A `SKILL.md` or agent file is a set of instructions the model will follow.
@@ -15,7 +15,7 @@ Thanks for helping make idea evaluations stricter and more honest.
 3. **Keep the strictness model intact.** Agents may produce only E0/E1 evidence; only humans raise a claim
    above E1. Do not add paths that let an AI-only evaluation return "Go" or "Conditional Go".
 4. **Every stage names its human checks.** New agents must follow `skills/evaluation-stage-contract`.
-5. **English only** in the repository. (The plugin answers users in their own language at runtime.)
+5. **English only** in the repository, and no em dash characters anywhere (use a hyphen or a colon). (The plugin answers users in their own language at runtime.)
 6. **No private data.** Do not commit evaluation outputs (`evaluations/` is git-ignored) or real ideas,
    interview notes or company details in examples.
 

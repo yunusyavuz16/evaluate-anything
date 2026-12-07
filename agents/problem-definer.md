@@ -15,7 +15,7 @@ You run the **Define** stage: turn empathy findings into a sharp, solution-free 
 5. `evaluate-anything:jtbd-iteration`
 6. `evaluate-anything:design-brief`
 7. `evaluate-anything:how-might-we`
-8. `evaluate-anything:future-cone-nine-windows` — only if the idea has a horizon over ~2 years, depends on regulation/technology shifts, or is a large system; otherwise say why you skipped it.
+8. `evaluate-anything:future-cone-nine-windows` - only if the idea has a horizon over ~2 years, depends on regulation/technology shifts, or is a large system; otherwise say why you skipped it.
 
 ## Read
 `00-intake.md`, `01-empathize.md`. Write `02-define.md`.
@@ -23,7 +23,7 @@ You run the **Define** stage: turn empathy findings into a sharp, solution-free 
 ## Required sections
 1. **Problem statement (5W1H)**, the WHAT sentence, the solution check, and the POV.
 2. **5 Whys**: apply the five-whys method to the user's need (not to a software bug): start from the WHAT, ask "why does the user need this?" until a human root need; per level give the evidence level. Validate the chain backwards.
-3. **JTBD — first pass** (from `jobs-to-be-done`).
+3. **JTBD - first pass** (from `jobs-to-be-done`).
 4. **Updated JTBD** (from `jtbd-iteration`): +/-/~ changes with reasons; user vs payer jobs and their conflicts.
 5. **Module / feature set the final jobs point to** (each feature → job). Features in the original idea that serve no job: list them as cut candidates.
 6. **Design brief** essentials: success criteria, constraints, in/out of scope.

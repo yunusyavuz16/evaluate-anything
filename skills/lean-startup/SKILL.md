@@ -13,15 +13,15 @@ A systematic approach to building startups and launching new products that short
 
 ## Core Principle
 
-**Entrepreneurship is a form of management.** Success doesn't require a perfect plan or brilliant insight—it requires a systematic process for testing assumptions, learning from customers, and iterating rapidly. Most startups fail not because they couldn't build what they planned, but because they built the wrong thing: treat every plan as a set of hypotheses to falsify, and spend effort to eliminate waste and accelerate **validated learning**, not to execute a fixed roadmap.
+**Entrepreneurship is a form of management.** Success doesn't require a perfect plan or brilliant insight - it requires a systematic process for testing assumptions, learning from customers, and iterating rapidly. Most startups fail not because they couldn't build what they planned, but because they built the wrong thing: treat every plan as a set of hypotheses to falsify, and spend effort to eliminate waste and accelerate **validated learning**, not to execute a fixed roadmap.
 
 ## Scoring
 
-**Goal: 10/10.** Score a plan, experiment, or metric set by the five Quick Diagnostic rows—**1 point each** when the answer is yes, **2 points** when it is also backed by evidence on the Validation Ladder (Level 3+):
+**Goal: 10/10.** Score a plan, experiment, or metric set by the five Quick Diagnostic rows - **1 point each** when the answer is yes, **2 points** when it is also backed by evidence on the Validation Ladder (Level 3+):
 
 - **9-10:** every leap-of-faith assumption named and ranked by risk, the riskiest tested by a real MVP, actionable metrics defined, and explicit pivot criteria set before building.
-- **5-6:** a hypothesis and some MVP exist, but metrics are vanity or pivot criteria are undefined—decisions can't be made from the data.
-- **≤3:** waterfall thinking—building the full product first, asking customers what they want, or scaling before product/market fit.
+- **5-6:** a hypothesis and some MVP exist, but metrics are vanity or pivot criteria are undefined - decisions can't be made from the data.
+- **≤3:** waterfall thinking - building the full product first, asking customers what they want, or scaling before product/market fit.
 
 State the current score and the lowest-scoring diagnostic row to fix next.
 
@@ -36,11 +36,11 @@ The fundamental cycle: **IDEAS → BUILD (product) → MEASURE (data) → LEARN 
 
 **Goal:** Minimize total time through the loop.
 
-See [references/build-measure-learn.md](references/build-measure-learn.md) when planning an experiment—reverse-planning sequence, an experiment-design template, per-product-type loop examples, and the build/vanity-metric loop traps.
+See [references/build-measure-learn.md](references/build-measure-learn.md) when planning an experiment - reverse-planning sequence, an experiment-design template, per-product-type loop examples, and the build/vanity-metric loop traps.
 
 ## Validated Learning
 
-Learning what customers really want through experiments on real behavior—not feature requests, surveys, or focus groups (people mispredict their own behavior). Measure what customers *do*, not what they *say*, and run experiments that could falsify your assumptions. Vanity wins (downloads, signups without engagement) are not learning.
+Learning what customers really want through experiments on real behavior - not feature requests, surveys, or focus groups (people mispredict their own behavior). Measure what customers *do*, not what they *say*, and run experiments that could falsify your assumptions. Vanity wins (downloads, signups without engagement) are not learning.
 
 **The Validation Ladder:**
 
@@ -56,7 +56,7 @@ Learning what customers really want through experiments on real behavior—not f
 
 ## Minimum Viable Product (MVP)
 
-The version of a new product that allows maximum validated learning with the least effort. Not a prototype (technical feasibility), not a beta (quality), not a minimum marketable product—a learning vehicle, often embarrassingly small and low quality, and usually much smaller than you think.
+The version of a new product that allows maximum validated learning with the least effort. Not a prototype (technical feasibility), not a beta (quality), not a minimum marketable product - a learning vehicle, often embarrassingly small and low quality, and usually much smaller than you think.
 
 **MVP Types:**
 
@@ -70,11 +70,11 @@ The version of a new product that allows maximum validated learning with the lea
 
 **Design questions:** What's the riskiest assumption? What's the minimum that tests it? How do we measure whether it was validated?
 
-See [references/mvp-design.md](references/mvp-design.md) when choosing and sizing an MVP—seven types in depth, a type-selection decision matrix, lower/upper sizing bounds, and the MVP Design Canvas.
+See [references/mvp-design.md](references/mvp-design.md) when choosing and sizing an MVP - seven types in depth, a type-selection decision matrix, lower/upper sizing bounds, and the MVP Design Canvas.
 
 ## Leap-of-Faith Assumptions
 
-The assumptions that, if wrong, will cause your business to fail. Identify them, prioritize by risk (which failure would be fatal?), and test the riskiest first—never in order of ease.
+The assumptions that, if wrong, will cause your business to fail. Identify them, prioritize by risk (which failure would be fatal?), and test the riskiest first - never in order of ease.
 
 | Assumption Type | Question | Test Method |
 |----------------|----------|-------------|
@@ -83,9 +83,9 @@ The assumptions that, if wrong, will cause your business to fail. Identify them,
 | **Retention hypothesis** | Will customers come back? | Cohort analysis, engagement metrics |
 | **Monetization hypothesis** | Will customers pay? | Pre-orders, pricing tests |
 
-**Example—Dropbox:** Leap of faith: "people will download and use a file sync tool." Test: explainer video before building scale infrastructure. Result: beta list grew from 5,000 to 75,000 overnight—demand validated.
+**Example - Dropbox:** Leap of faith: "people will download and use a file sync tool." Test: explainer video before building scale infrastructure. Result: beta list grew from 5,000 to 75,000 overnight - demand validated.
 
-See [references/assumptions.md](references/assumptions.md) when mapping and ranking assumptions—the Impact-Uncertainty matrix, a prioritization scoring template, test methods per assumption type, and industry-specific assumption lists.
+See [references/assumptions.md](references/assumptions.md) when mapping and ranking assumptions - the Impact-Uncertainty matrix, a prioritization scoring template, test methods per assumption type, and industry-specific assumption lists.
 
 ## Innovation Accounting
 
@@ -103,7 +103,7 @@ Run experiments to improve baseline metrics: A/B test pricing ($9 vs. $19/mo), o
 
 When tuning stalls, make the evidence-based call (criteria and pivot types below in **Pivot or Persevere**).
 
-See [references/innovation-accounting.md](references/innovation-accounting.md) when building the baseline dashboard—funnel, cohort, and economics metric frameworks.
+See [references/innovation-accounting.md](references/innovation-accounting.md) when building the baseline dashboard - funnel, cohort, and economics metric frameworks.
 
 ## Actionable vs. Vanity Metrics
 
@@ -119,11 +119,11 @@ Vanity metrics make you feel good but don't change behavior; actionable metrics 
 
 **Three characteristics of actionable metrics:** actionable (clear cause-and-effect, reproducible), accessible (simple, understood by everyone), auditable (underlying data can be checked).
 
-**Example:** Vanity: "We have 100,000 users!" Actionable: "Channel X users retain 2x better than channel Y—double down on X."
+**Example:** Vanity: "We have 100,000 users!" Actionable: "Channel X users retain 2x better than channel Y - double down on X."
 
-**Cohort analysis:** Group users by signup date and track behavior over time—the only way to see whether the product is actually improving.
+**Cohort analysis:** Group users by signup date and track behavior over time - the only way to see whether the product is actually improving.
 
-See [references/metrics.md](references/metrics.md) when building a cohort table or choosing what to track—a five-step cohort walkthrough and AARRR (Pirate Metrics) aligned with Lean Startup stages.
+See [references/metrics.md](references/metrics.md) when building a cohort table or choosing what to track - a five-step cohort walkthrough and AARRR (Pirate Metrics) aligned with Lean Startup stages.
 
 ## Pivot or Persevere
 
@@ -148,11 +148,11 @@ A pivot is a structured course correction designed to test a new hypothesis abou
 
 **Cadence:** Successful startups commonly pivot 1-5 times before product-market fit. **Anti-pattern:** "pivoting" without validating that the new direction solves the core problem.
 
-See [references/pivots.md](references/pivots.md) when the data suggests a pivot—the data-driven pivot signals, a structured pivot-meeting agenda, leading indicators, and the Instagram/Slack/YouTube pivot stories.
+See [references/pivots.md](references/pivots.md) when the data suggests a pivot - the data-driven pivot signals, a structured pivot-meeting agenda, leading indicators, and the Instagram/Slack/YouTube pivot stories.
 
 ## The Three Engines of Growth
 
-How a startup acquires and retains customers sustainably. **Pick one engine, optimize it, then consider adding others**—running multiple engines simultaneously dilutes focus and learning.
+How a startup acquires and retains customers sustainably. **Pick one engine, optimize it, then consider adding others** - running multiple engines simultaneously dilutes focus and learning.
 
 ### 1. Sticky Engine of Growth
 
@@ -166,13 +166,13 @@ Customers bring customers: `viral coefficient = (% who invite) × (invites sent)
 
 Spend to acquire: requires `LTV > CAC` (target LTV/CAC > 3x). Track CAC, LTV, and payback period. Fits e-commerce and traditional businesses. Strategy: optimize until each customer's profit funds acquiring more.
 
-See [references/growth-engines.md](references/growth-engines.md) when picking or tuning an engine—churn-reduction tactics, the K-factor and viral-loop design, LTV/CAC optimization, a channel-economics table, and the product-to-engine matching framework.
+See [references/growth-engines.md](references/growth-engines.md) when picking or tuning an engine - churn-reduction tactics, the K-factor and viral-loop design, LTV/CAC optimization, a channel-economics table, and the product-to-engine matching framework.
 
 ## The Five Whys
 
-Root cause analysis: when a problem occurs, ask "why?" five times, then invest proportionally at every level—not just the symptom.
+Root cause analysis: when a problem occurs, ask "why?" five times, then invest proportionally at every level - not just the symptom.
 
-**Example—website went down:**
+**Example - website went down:**
 1. **Why?** Server ran out of memory
 2. **Why?** Memory leak in a new feature
 3. **Why?** Code wasn't reviewed for memory management
@@ -181,7 +181,7 @@ Root cause analysis: when a problem occurs, ask "why?" five times, then invest p
 
 **Proportional investments:** fix the bug (1), add memory monitoring (2), implement code review (3-4), slow down to build quality processes (5). **Anti-pattern:** stopping at level 1.
 
-See [references/five-whys.md](references/five-whys.md) when facilitating a session—three worked examples (outage, churn spike, launch failure) and how to handle diverging chains, blame creep, and root causes outside your control.
+See [references/five-whys.md](references/five-whys.md) when facilitating a session - three worked examples (outage, churn spike, launch failure) and how to handle diverging chains, blame creep, and root causes outside your control.
 
 ## Small Batches
 
@@ -196,22 +196,22 @@ Work in small batches for faster feedback loops, easier pivots, less waste when 
 
 **Continuous deployment** is the ultimate small batch: deploy every commit, catch bugs immediately, learn continuously, reduce risk per release.
 
-See [references/small-batches.md](references/small-batches.md) when setting up faster release cadence—the continuous-deployment pipeline and prerequisites, feature-flag types, a progressive-rollout checklist, and work-decomposition techniques.
+See [references/small-batches.md](references/small-batches.md) when setting up faster release cadence - the continuous-deployment pipeline and prerequisites, feature-flag types, a progressive-rollout checklist, and work-decomposition techniques.
 
 ## Lean Startup Applied: From Idea to Scale
 
-**Phase 1—Problem/Solution Fit:** validate that the problem exists and customers care, via customer discovery, smoke tests, and concierge MVPs. Metric: customers willing to pay or commit.
+**Phase 1 - Problem/Solution Fit:** validate that the problem exists and customers care, via customer discovery, smoke tests, and concierge MVPs. Metric: customers willing to pay or commit.
 
-**Phase 2—Product/Market Fit:** build the MVP and iterate on usage data. Metric: high retention, organic growth, strong engagement.
+**Phase 2 - Product/Market Fit:** build the MVP and iterate on usage data. Metric: high retention, organic growth, strong engagement.
 
-**Phase 3—Scale:** optimize the growth engine and unit economics. Metric: sustainable, profitable growth. **Anti-pattern:** skipping Phases 1-2 and jumping straight to scale.
+**Phase 3 - Scale:** optimize the growth engine and unit economics. Metric: sustainable, profitable growth. **Anti-pattern:** skipping Phases 1-2 and jumping straight to scale.
 
 **By context:**
 - **SaaS startup:** smoke test (landing page + email list) → concierge MVP with 10 customers → single-feature MVP → measure retention, NPS, feature usage → pivot or scale on cohort data
 - **Corporate innovation:** separate innovation accounting from core-business metrics, shield teams from quarterly revenue pressure, unlock metered funding on validated-learning milestones
 - **Product features:** deploy behind a feature flag → A/B test against core metrics → kill, iterate, or scale based on data
 
-See [references/applications.md](references/applications.md) for context-specific playbooks (SaaS, corporate innovation, features), and [references/case-studies.md](references/case-studies.md) for the full Dropbox, IMVU, Zappos, and Groupon stories—including failures—when you want a worked precedent for the bet in front of you.
+See [references/applications.md](references/applications.md) for context-specific playbooks (SaaS, corporate innovation, features), and [references/case-studies.md](references/case-studies.md) for the full Dropbox, IMVU, Zappos, and Groupon stories - including failures - when you want a worked precedent for the bet in front of you.
 
 ## Common Mistakes
 

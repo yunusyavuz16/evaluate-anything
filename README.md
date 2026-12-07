@@ -1,6 +1,6 @@
 # evaluate-anything
 
-A Claude Code plugin that evaluates any idea — product, startup, feature, project, internal initiative —
+A Claude Code plugin that evaluates any idea - product, startup, feature, project, internal initiative -
 with a **multi-agent design-thinking pipeline** and a **deliberately strict verdict**, and tells you
 exactly **where real people must check the result**.
 
@@ -16,7 +16,7 @@ exactly **where real people must check the result**.
   whether it is verdict-critical. Agent scores must be re-done blind by two people.
 - **Strict by construction.** Every claim gets an evidence level (E0 speculation → E5 commitment).
   Scores are capped by evidence, six gates override scores, and an **AI-only evaluation can never return
-  "Go"** — the best it can say is "Test First".
+  "Go"** - the best it can say is "Test First".
 - **Nothing invented.** Unknown facts are UNKNOWN. Market facts need URLs; an auditor agent spot-checks them.
 - **Reuse, not reinvention.** 28 skills and the red-team agent come from established open-source
   repositories (see [THIRD_PARTY.md](THIRD_PARTY.md)); only the orchestration, the strictness layer and a few design-thinking methods are written here.

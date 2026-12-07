@@ -1,6 +1,6 @@
 ---
 name: evaluation-stage-contract
-description: The output contract every evaluate-anything stage agent follows — file layout, evidence tags, the mandatory "Human validation required" block, and the return summary. Load it first in any evaluate-anything agent before writing a stage file.
+description: The output contract every evaluate-anything stage agent follows - file layout, evidence tags, the mandatory "Human validation required" block, and the return summary. Load it first in any evaluate-anything agent before writing a stage file.
 ---
 
 # Evaluation Stage Contract
@@ -29,7 +29,7 @@ Load every skill listed in your agent definition with the Skill tool (names are 
 ## File layout (`<folder>/<NN-stage>.md`)
 
 ```
-# <NN> <Stage name> — <idea short name>
+# <NN> <Stage name> - <idea short name>
 > Produced by agent <name>. AI draft: every conclusion here needs human validation (see the end of this file).
 
 ## Summary (max 8 bullets)
