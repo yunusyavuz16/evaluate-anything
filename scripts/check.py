@@ -73,7 +73,7 @@ try:
 except (OSError, ValueError, KeyError, IndexError) as exc:
     errors.append(f"manifest error: {exc}")
 
-EM_DASH = "—"
+EM_DASH = chr(0x2014)
 for path in ROOT.rglob("*"):
     if ".git" in path.parts or not path.is_file() or path.suffix.lower() == ".png":
         continue
