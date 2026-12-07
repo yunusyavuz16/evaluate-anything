@@ -1,0 +1,14 @@
+{
+  "name": "evaluate-anything",
+  "owner": {
+    "name": "yunusyavuz16"
+  },
+  "description": "evaluate-anything: strict, evidence-graded design-thinking evaluation of any idea, with a plan for what real people must validate.",
+  "plugins": [
+    {
+      "name": "evaluate-anything",
+      "source": "./",
+      "description": "Run /evaluate-anything:evaluate on any idea: specialist agents for Empathize, Define, Ideate, Prototype and Test, a red team, an evidence auditor and a strict verdict judge."
+    }
+  ]
+}

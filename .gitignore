@@ -1,0 +1,12 @@
+# evaluation outputs from running the plugin (may contain private ideas)
+evaluations/
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
+.vscode/
+.idea/
+# Python
+__pycache__/
+*.pyc

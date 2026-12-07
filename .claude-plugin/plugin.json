@@ -1,0 +1,13 @@
+{
+  "name": "evaluate-anything",
+  "description": "Strict, multi-agent design-thinking evaluation of any idea: evidence-graded, gated verdicts and an explicit plan for what real people must validate.",
+  "version": "0.2.0",
+  "author": {
+    "name": "yunusyavuz16",
+    "url": "https://github.com/yunusyavuz16"
+  },
+  "homepage": "https://github.com/yunusyavuz16/evaluate-anything",
+  "repository": "https://github.com/yunusyavuz16/evaluate-anything",
+  "license": "MIT",
+  "keywords": ["design-thinking", "idea-validation", "product-discovery", "startup", "evaluation", "agents", "human-in-the-loop"]
+}
