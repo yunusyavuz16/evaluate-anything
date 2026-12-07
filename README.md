@@ -26,6 +26,10 @@ Unlike "rate my idea" prompts, it is built to resist flattery: every claim gets 
 /evaluate-anything:evaluate "a tool-sharing service for neighbours in apartment buildings"
 ```
 
+<p align="center">
+  <img src="docs/pipeline.svg" alt="evaluate-anything pipeline: intake, then seven agent waves (understand, define, ideate, prototype, red team, evidence audit, verdict); the verdict goes to humans for validation, and real evidence re-runs the audit and the verdict" width="100%">
+</p>
+
 ## Contents
 
 - [Why evaluate-anything](#why-evaluate-anything)
