@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `examples/`: a full example evaluation (neighbour tool sharing, verdict Test First). With the 0.2.1 length budget,
+  stage files shrank from 35-83 KB to 16-34 KB and a full run went from about an hour and $30 to about 40 minutes and $14.
+
 ## 0.2.1 - 2026-12-08
 
 Fixes from the first full end-to-end run (all 10 agents, 38 skills, no permission denials; the AI-only cap on the verdict held):

@@ -97,6 +97,8 @@ evaluations/<idea>-<date>/
   REPORT.md               the output you asked for
 ```
 
+**See a real one:** [examples/neighbour-tool-sharing-2026-12-08/REPORT.md](examples/neighbour-tool-sharing-2026-12-08/REPORT.md), a full run on a neighbourhood tool-sharing idea (verdict: Test First, 36/100), with every stage file next to it.
+
 Output modes: **decision**, **test plan**, **improvement ideas**, or a **one-page shareable report**. Every mode includes "Where humans must evaluate" and a **blind human re-score** sheet: two people who are not attached to the idea score it before seeing the AI's scores.
 
 ## How it works
@@ -145,7 +147,7 @@ No. It structures the thinking, finds sources and raises objections. It explicit
 Because nothing an AI writes on its own is evidence that people have the problem, want the solution or will pay. Those facts come from people (E3 to E5).
 
 **How long does a run take, and what does it cost?**
-A full run is heavy. In our end-to-end test (version 0.2.0, full depth, Claude Opus) it took about an hour and used roughly $30 of tokens at API list prices; on a subscription plan it takes a large share of the usage limit. Version 0.2.1 adds a length budget to every stage file to bring this down. Quick depth runs five agents (Define, market research, red team, evidence audit and verdict) and costs a fraction of a full run. The agents use the model you have selected, so a smaller model is cheaper still.
+A full run is heavy. With version 0.2.1 (full depth, Claude Opus) the [example](examples/) took about 40 minutes and about $14 of tokens at API list prices; on a subscription plan it takes a noticeable share of the usage limit. Before the 0.2.1 length budget, a full run took about an hour and about $30. Quick depth runs five agents (Define, market research, red team, evidence audit and verdict) and costs a fraction of a full run. The agents use the model you have selected, so a smaller model is cheaper still.
 
 **Which languages does it support?**
 The repository is in English; the plugin replies in the language you write in.
