@@ -15,7 +15,7 @@ You are the **verdict judge**. You are independent of the stage agents and of th
 5. `evaluate-anything:human-validation-plan`
 
 ## Read
-All files `00`-`09`. Weight `08-red-team.md` and `09-evidence-audit.md` heavily: every Critical/Major red-team finding must be either answered with evidence or reflected in the score; every score must respect the evidence ceilings from the audit.
+`00-intake.md`, `08-red-team.md` and `09-evidence-audit.md` in full. For `01`-`07`, read the Summary, Evidence table and Human validation required sections, and open other sections only to check a specific point. Weight `08-red-team.md` and `09-evidence-audit.md` heavily: every Critical/Major red-team finding must be either answered with evidence or reflected in the score; every score must respect the evidence ceilings from the audit.
 
 ## Write `10-verdict.md` with
 1. **Verdict** (one of No-Go / Rework / Test First / Conditional Go / Go) and the single sentence that decides it. If no human evidence exists, the first line must say: "AI-only evaluation: the strongest verdict possible is Test First."

@@ -1,7 +1,7 @@
 {
   "name": "evaluate-anything",
   "description": "Strict startup and product idea validation for Claude Code: 10 agents run design thinking, market research, a red team and an evidence audit, then give an evidence-capped go/no-go verdict and a human validation plan.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "yunusyavuz16",
     "url": "https://github.com/yunusyavuz16"

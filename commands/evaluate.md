@@ -17,7 +17,7 @@ If no idea was given, ask for it in one sentence and stop.
 Ask in the user's language, with short lettered options:
 1. **Where are you?** (a) just had the idea (b) torn between several ideas (c) built something that isn't catching on (d) preparing to pitch / present
 2. **What do you want back?** (a) a decision (b) a test plan (c) ideas to improve it (d) a one-page shareable report
-3. **Depth?** (a) full - all agents, ~15-30 min (b) quick - define, market, red team and verdict only
+3. **Depth?** (a) full - all 10 agents, about an hour and many tokens (b) quick - define, market, red team, audit and verdict, much faster and cheaper
 4. **Context** (answer what you can, skip the rest): who is it for and how do they cope today? · why you, and the stage (idea / prototype / users)? · country/market and language? · constraints (time, money, skills, data access)? · known competitors?
 5. **Real evidence you already have** - this matters most: interviews or conversations with target users (how many, what you learned), observed usage, sign-ups, payments, letters of intent, expert reviews. "None" is a fine answer.
 
@@ -44,9 +44,9 @@ Give every agent: the folder path, the one-line idea, its output file name, and 
 
 In quick depth, problem-definer reads only 00 and 03; the judge notes which stages were skipped and treats their gates as UNKNOWN.
 
-**Red-team brief** (the `contrarian` agent is generic, so give it this): "Read `00-intake.md` and the stage files 01-07 in `<folder>`. Stress-test the idea and the evaluation itself: steel-man first, then assumption audit, pre-mortem, inversion (including 'what if we did nothing'), second-order effects, and who is harmed. Severity must be earned. Write your full analysis to `<folder>/08-red-team.md` in <language>, starting with the line '> Produced by agent contrarian (red team). AI draft: needs human review.' and ending with a section 'Human validation required' (what people must check to confirm or refute each Critical/Major finding). Reply with the file path and your Critical/Major findings."
+**Red-team brief** (the `contrarian` agent is generic, so give it this): "Read `00-intake.md` and the stage files 01-07 in `<folder>`. Stress-test the idea and the evaluation itself: steel-man first, then assumption audit, pre-mortem, inversion (including 'what if we did nothing'), second-order effects, and who is harmed. Severity must be earned. Tag every load-bearing claim `[E0]` (reasoning) or `[E1: <source>]` (cited), and keep the file under about 2,500 words. Write your full analysis to `<folder>/08-red-team.md` in <language>, starting with the line '> Produced by agent contrarian (red team). AI draft: needs human review.' and ending with a section 'Human validation required' (what people must check to confirm or refute each Critical/Major finding). Reply with the file path and your Critical/Major findings."
 
-After each wave, **check the files**: they exist, follow the contract (evidence tags, SIMULATED labels, non-empty "Human validation required"), and contain no unsourced numbers presented as fact. If a file fails, send the agent back once with the specific problem. Tell the user in one line what finished and what is running.
+After each wave, **check the files**: they exist, follow the contract (evidence tags, SIMULATED labels, non-empty "Human validation required"), and contain no unsourced numbers presented as fact. A file also fails if its load-bearing claims carry almost no evidence tags. If a file fails, send the agent back once with the specific problem. Tell the user in one line what finished and what is running.
 
 ## Step 3 - Deliver
 

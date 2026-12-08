@@ -144,8 +144,8 @@ No. It structures the thinking, finds sources and raises objections. It explicit
 **Why can't an AI-only evaluation return "Go"?**
 Because nothing an AI writes on its own is evidence that people have the problem, want the solution or will pay. Those facts come from people (E3 to E5).
 
-**How long does a run take?**
-A full run uses many agents with web research and takes roughly 15 to 30 minutes. Quick depth runs only Define, market research, red team and verdict.
+**How long does a run take, and what does it cost?**
+A full run is heavy. In our end-to-end test (version 0.2.0, full depth, Claude Opus) it took about an hour and used roughly $30 of tokens at API list prices; on a subscription plan it takes a large share of the usage limit. Version 0.2.1 adds a length budget to every stage file to bring this down. Quick depth runs five agents (Define, market research, red team, evidence audit and verdict) and costs a fraction of a full run. The agents use the model you have selected, so a smaller model is cheaper still.
 
 **Which languages does it support?**
 The repository is in English; the plugin replies in the language you write in.
@@ -164,4 +164,4 @@ Built on skills and agents from [phuryn/pm-skills](https://github.com/phuryn/pm-
 
 MIT licensed ([LICENSE](LICENSE)). Third-party skills and agents keep their own licenses ([licenses/](licenses/)).
 
-**Limits:** evaluate-anything is a thinking and planning aid. Web research quality depends on what the agents can find; anything unverified is marked. A full run uses a significant number of tokens.
+**Limits:** evaluate-anything is a thinking and planning aid. Web research quality depends on what the agents can find; anything unverified is marked. A full run uses a lot of tokens (see the FAQ); start with quick depth if you are unsure.

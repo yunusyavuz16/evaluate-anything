@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.1 - 2026-12-08
+
+Fixes from the first full end-to-end run (all 10 agents, 38 skills, no permission denials; the AI-only cap on the verdict held):
+- Stage files ran to 35-83 KB each and every later agent read them all, so a full run took about an hour.
+  The stage contract now sets a length budget (about 2,500 words, tables over prose, no restating earlier stages)
+  and agents read the Summary, Evidence table and Human validation required of earlier stages first.
+- The verdict judge reads the red team and evidence audit in full and only the key sections of stages 01-07.
+- The red-team brief now asks for evidence tags and the same length budget; the first run's red team had none.
+- The orchestrator now sends back a stage file whose claims carry almost no evidence tags.
+- The intake and the README give realistic time and cost figures.
+
 ## 0.2.0 - 2026-12-07
 
 - Multi-agent pipeline: empathy-researcher, market-analyst, risk-ethics-reviewer, problem-definer,
