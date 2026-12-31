@@ -43,6 +43,8 @@ No-Go · Rework · **Test First** · Conditional Go · Go.
 - No human evidence on problem and value → **Test First at best**.
 - Conditional Go needs problem and value at E3+.
 - Go needs score ≥ 80, problem and value at E4+, viability at E3+, and a blind human re-score within 1 point.
+  A score of 65 or more with problem and value at E3+ that misses any of these is Conditional Go.
+- A case that no rule covers is Test First.
 
 ## 6. Where humans must evaluate
 

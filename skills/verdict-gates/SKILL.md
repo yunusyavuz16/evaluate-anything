@@ -44,8 +44,9 @@ Apply in order; first match wins:
 2. Evidence ceiling for Problem or Value is E0-E1 (no human evidence yet) → **Test First**, regardless of score. State: "This verdict is based on AI analysis only."
 3. Total < 45 → **Rework**.
 4. Total 45-64, or any dimension at 0-1 → **Test First**.
-5. Total 65-79, Problem and Value at ≥ E3 → **Conditional Go** (list the conditions).
-6. Total ≥ 80, Problem and Value at ≥ E4, Viability at ≥ E3, and two humans have re-scored independently within 1 point of these scores → **Go**.
+5. Total ≥ 80, Problem and Value at ≥ E4, Viability at ≥ E3, and two humans have re-scored independently within 1 point of these scores → **Go**.
+6. Total ≥ 65, Problem and Value at ≥ E3 → **Conditional Go** (list the conditions). This includes totals of 80 or more that miss a Go requirement.
+7. Anything else → **Test First** (for example, a high total where Problem or Value rests only on E2 expert review).
 
 **An AI-only evaluation can never return Go or Conditional Go.** Say so plainly when it is the case.
 

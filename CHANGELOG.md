@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Verdict rules had no outcome for some evaluations: a total of 80 or more that missed a Go requirement
+  (every dimension at 4 from E3 interviews gives exactly 80), or 65 or more with Problem or Value at E2.
+  The first is now Conditional Go when Problem and Value are at E3+, and anything unmatched is Test First.
 - `examples/`: a full example evaluation (neighbour tool sharing, verdict Test First). With the 0.2.1 length budget,
   stage files shrank from 35-83 KB to 16-34 KB and a full run went from about an hour and $30 to about 40 minutes and $14.
 
